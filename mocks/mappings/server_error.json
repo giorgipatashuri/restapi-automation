@@ -1,0 +1,10 @@
+{
+  "request": {
+    "method": "GET",
+    "urlPath": "/users/error"
+  },
+  "response": {
+    "status": 500,
+    "jsonBody": { "error": "Internal Server Error" }
+  }
+}

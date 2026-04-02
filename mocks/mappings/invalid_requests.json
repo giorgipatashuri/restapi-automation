@@ -1,0 +1,28 @@
+{
+  "mappings": [
+  {
+    "priority": 1,
+    "request": {
+      "method": "GET",
+      "urlPath": "/users",
+      "queryParameters": { "age": { "matches": "-1|0|999" } }
+    },
+    "response": {
+      "status": 400,
+      "jsonBody": { "error": "Invalid age parameter" }
+    }
+  },
+  {
+    "priority": 1,
+    "request": {
+      "method": "GET",
+      "urlPath": "/users",
+      "queryParameters": { "gender": { "matches": "unknown|other|xyz" } }
+    },
+    "response": {
+      "status": 422,
+      "jsonBody": { "error": "Invalid gender value" }
+    }
+  }
+  ]
+}

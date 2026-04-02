@@ -1,0 +1,28 @@
+{
+  "mappings": [
+  {
+    "priority": 1,
+    "request": {
+      "method": "GET",
+      "urlPath": "/users",
+      "queryParameters": { "gender": { "equalTo": "male" } }
+    },
+    "response": {
+      "status": 200,
+      "jsonBody": [ { "id": 2, "name": "Bob", "age": 25, "gender": "male" } ]
+    }
+  },
+  {
+    "priority": 1,
+    "request": {
+      "method": "GET",
+      "urlPath": "/users",
+      "queryParameters": { "gender": { "equalTo": "female" } }
+    },
+    "response": {
+      "status": 200,
+      "jsonBody": [ { "id": 1, "name": "Alice", "age": 30, "gender": "female" } ]
+    }
+  }
+  ]
+}
